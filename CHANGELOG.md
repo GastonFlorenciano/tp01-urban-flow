@@ -98,3 +98,14 @@
 - Se desarrolló un algoritmo de coincidencia estricta de izquierda a derecha con un umbral de aceptación del 80% (ratio >= 0.80).
 - Se cruzaron los datos de la evidencia visual con el DataFrame original de multas de velocidad (`speeding_fines.csv`).
 - Se exportó el nuevo conjunto de datos combinado en `data/processed/speeding_fines_image.csv` incluyendo las tres columnas obligatorias (`imagen`, `patente_imagen` y `ratio`).
+
+### [Día 5] - Ejercicio 05 - Análisis de métricas del dataset
+### Agregado
+- Cálculo de la cantidad de multas sin imágenes y con imágenes asociadas.
+- Identificación y conteo de imágenes sin match en el dataset.
+- Análisis de la cantidad de multas pendientes de pago (generales y con evidencia visual).
+
+### [Día 6] - Ejercicio 06 - Conclusión del Trabajo Práctico
+### Agregado
+- Redacción de la conclusión general sobre la integración de imágenes y datos estructurados.
+- Generación del archivo con la conclusión en `data/Readme.md`.
