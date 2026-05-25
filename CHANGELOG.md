@@ -70,3 +70,10 @@
 ## Día 6
 - Cálculo del porcentaje de infracciones con fecha de error (1932-01-01).
 - Cálculo del porcentaje de infracciones ocurridas a las 00:00.
+
+## Sprint 2
+
+### [Día 1] - Ejercicio 01 - Configuración repo y branch
+### Agregado
+   - Creación de branch Sprint_2 desde Sprint_1.
+   - Descarga y extracción del dataset de imágenes en data/raw/imgs/.
