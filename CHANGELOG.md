@@ -91,3 +91,10 @@
 - Aplicación de suavizado y guardado en data/interim/imgs/03_02_blur.
 - Aplicación de detección de bordes y guardado en data/interim/imgs/03_03_canny.
 - Exportación de imágenes procesadas en data/interim/imgs/.
+
+### [Día 4] - Ejercicio 04 - Extracción de Información Visual e Integración
+- Se implementó la extracción automática de texto de patentes mediante la librería EasyOCR sobre el dataset de imágenes.
+- Se actualizó la estructura del archivo intermedio `group_images.json` guardando los textos detectados en la clave `patent`.
+- Se desarrolló un algoritmo de coincidencia estricta de izquierda a derecha con un umbral de aceptación del 80% (ratio >= 0.80).
+- Se cruzaron los datos de la evidencia visual con el DataFrame original de multas de velocidad (`speeding_fines.csv`).
+- Se exportó el nuevo conjunto de datos combinado en `data/processed/speeding_fines_image.csv` incluyendo las tres columnas obligatorias (`imagen`, `patente_imagen` y `ratio`).
