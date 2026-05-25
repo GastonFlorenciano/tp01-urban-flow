@@ -77,3 +77,9 @@
 ### Agregado
    - Creación de branch Sprint_2 desde Sprint_1.
    - Descarga y extracción del dataset de imágenes en data/raw/imgs/.
+
+### [Día 2] - Ejercicio 02 - Clasificación de imágenes
+### Agregado
+   - Clasificación plates/completes por área promedio.
+   - group_images.json en data/interim/.
+   - Función mostrar_muestras.
