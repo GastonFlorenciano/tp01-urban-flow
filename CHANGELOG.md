@@ -83,3 +83,11 @@
    - Clasificación plates/completes por área promedio.
    - group_images.json en data/interim/.
    - Función mostrar_muestras.
+
+### [Día 3] - Ejercicio 03 - Procesamiento de imagenes
+### Agregado
+- Creación de carpetas data/interim/imgs/03_01_gray_scale y data/interim/imgs/03_02_blur y data/interim/imgs/03_03_canny.
+- Aplicación de escala de grises y guardado en data/interim/imgs/03_01_gray_scale.
+- Aplicación de suavizado y guardado en data/interim/imgs/03_02_blur.
+- Aplicación de detección de bordes y guardado en data/interim/imgs/03_03_canny.
+- Exportación de imágenes procesadas en data/interim/imgs/.
