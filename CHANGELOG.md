@@ -139,3 +139,12 @@
    - Generación y seguimiento del archivo de rastreo liviano data/raw/imgs.dvc en Git.
 ### Modificado
    - Desvinculación de la carpeta física de imágenes pesadas del control de Git, delegando el almacenamiento a DVC.
+
+### [Día 3] - Ejercicio 06 - Migración de Datos a Base Relacional
+### Agregado
+   - Creación automática de la base de datos SQLite transito.db.
+   - Generación de tablas relacionales mediante SQLAlchemy ORM.
+   - Migración de registros desde speeding_fines_image.csv.
+   - Persistencia de vehículos, radares, multas y evidencias.
+### Modificado
+   - Normalización de registros sin radar_id mediante identificadores generados.
