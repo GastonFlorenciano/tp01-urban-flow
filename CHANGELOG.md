@@ -172,3 +172,9 @@
 ### [Día 7] - Ejercicio 10 - Cierre del Sprint 3
 ### Agregado
    - Redacción de la conclusión técnica y justificación de la arquitectura híbrida adoptada (SQLAlchemy, DVC, ChromaDB).
+
+### [Día 2.5] - Ejercicios 03, 04 y 05 - Modelado Lógico y Relacional
+### Agregado
+   - Diseño del modelo lógico para las entidades Vehiculo, Multa, Radar y Evidencia.
+   - Desarrollo de la función `procesar_fila_csv` para el mapeo de datos del archivo original.
+   - Estructuración del modelo relacional con SQLAlchemy ORM, definiendo claves primarias y relaciones foráneas.
