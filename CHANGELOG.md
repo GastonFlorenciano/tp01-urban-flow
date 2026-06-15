@@ -125,3 +125,10 @@
 ### [Día 7] - Ejercicio 10 - Cierre del Sprint 3
 ### Agregado
    - Redacción de la conclusión técnica y justificación de la arquitectura híbrida adoptada (SQLAlchemy, DVC, ChromaDB).
+
+## Sprint 3
+
+### [Día 1] - Ejercicio 01 - Inicialización de rama Sprint_3
+### Agregado
+   - Creación de branch Sprint_3 desde Sprint_2.
+   - Bloque de control de calidad para validar la existencia física de datasets previos.
