@@ -148,3 +148,11 @@
    - Persistencia de vehículos, radares, multas y evidencias.
 ### Modificado
    - Normalización de registros sin radar_id mediante identificadores generados.
+
+### [Día 4] - Ejercicio 07 - Consultas Analíticas SQLAlchemy
+### Agregado
+   - Consulta Top 10 patentes con mayor cantidad de multas.
+   - Consulta Top 10 multas sin evidencia visual.
+   - Consulta de radares con mayor volumen de infracciones.
+   - Consulta de patentes reincidentes por período.
+   - Estadísticas de porcentaje de multas confirmadas visualmente.
