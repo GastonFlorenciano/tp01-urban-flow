@@ -132,3 +132,10 @@
 ### Agregado
    - Creación de branch Sprint_3 desde Sprint_2.
    - Bloque de control de calidad para validar la existencia física de datasets previos.
+
+### [Día 2] - Ejercicio 02 - Inicialización de DVC y migración de imágenes
+### Agregado
+   - Inicialización de las herramientas de Data Version Control (DVC) y vinculación al remoto local.
+   - Generación y seguimiento del archivo de rastreo liviano data/raw/imgs.dvc en Git.
+### Modificado
+   - Desvinculación de la carpeta física de imágenes pesadas del control de Git, delegando el almacenamiento a DVC.
