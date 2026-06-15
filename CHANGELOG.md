@@ -109,3 +109,19 @@
 ### Agregado
 - Redacción de la conclusión general sobre la integración de imágenes y datos estructurados.
 - Generación del archivo con la conclusión en `data/Readme.md`.
+
+### [Día 5] - Ejercicio 08 - Población de Base de Datos Vectorial
+### Agregado
+   - Inicialización de cliente persistente de ChromaDB y modelo OpenCLIP.
+   - Creación y población de la colección `patente_vectorial`.
+   - Implementación de procesamiento por lotes (batching) para optimización de memoria.
+   - Control de colisiones (DuplicateIDError) mediante estructuras set para imágenes procesadas.
+
+### [Día 6] - Ejercicio 09 - Búsqueda de patentes por similitud
+### Agregado
+   - Desarrollo de la función `buscar_patente_imagen` para la vectorización de imágenes de consulta.
+   - Integración de consultas híbridas: cruce de la distancia vectorial en ChromaDB con los registros transaccionales en SQLite.
+
+### [Día 7] - Ejercicio 10 - Cierre del Sprint 3
+### Agregado
+   - Redacción de la conclusión técnica y justificación de la arquitectura híbrida adoptada (SQLAlchemy, DVC, ChromaDB).
